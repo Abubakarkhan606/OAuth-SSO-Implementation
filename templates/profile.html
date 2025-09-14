@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Your Profile</title>
+  </head>
+  <body>
+    <h1>User Profile</h1>
+    <img src="{{ user.picture }}" alt="Profile Photo" width="100" />
+    <p><strong>Name:</strong> {{ user.name }}</p>
+    <p><strong>Email:</strong> {{ user.email }}</p>
+    <p><a href="/">Back to Home</a> | <a href="/logout">Logout</a></p>
+  </body>
+</html>
